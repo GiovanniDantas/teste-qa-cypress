@@ -1,0 +1,8 @@
+# Default content
+node_modules/
+
+# Cypress folders
+cypress/videos
+cypress/results
+cypress/screenshots
+

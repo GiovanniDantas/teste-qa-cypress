@@ -1,0 +1,10 @@
+{
+  "baseUrl": "http://dev.realworld.io.fakeurl/#",
+  "env": {
+    "envName": "DEV Env",
+    "baseUrlApi": "https://serverest.fakeurl",
+    "userName": "user-not-exist",
+    "userPass": "pass-not-exist"
+    
+  }
+}
